@@ -56,8 +56,6 @@ output. Results can vary if the dataset, split or model settings change.
 UCI Machine Learning Repository — Student Performance:
 https://archive.ics.uci.edu/dataset/320/student+performance
 
-## Suggested GitHub repository name
-`student-performance-prediction`
 
 ## Suggested repository description
 `A beginner-friendly machine learning practical using a Decision Tree Classifier to
